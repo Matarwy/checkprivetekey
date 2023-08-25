@@ -2,6 +2,8 @@ from web3 import Web3
 from web3.middleware import geth_poa_middleware
 from eth_account import Account
 
+import utils.transport
+import utils.session
 # connect to the Binance Smart Chain network using a Web3 provider
 web3 = Web3(Web3.HTTPProvider('https://bsc-dataseed.binance.org'))
 
